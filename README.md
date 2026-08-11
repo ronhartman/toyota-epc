@@ -1,4 +1,4 @@
-# Toyota EPC API (Toypta Electronic Parts Catalog)
+# Toyota EPC API (Toyota Electronic Parts Catalog)
 
 A REST API providing access to Toyota Electronic Parts Catalog (EPC) data.
 
